@@ -55,3 +55,12 @@ Every `*-16bit.png` file in this repository is a **verified 16-bit single-channe
 ## License
 
 All 4 sample depth maps and `.STL` models in this starter pack are released under **CC0 1.0 Universal (Public Domain)** — test, engrave, carve, and 3D print freely!
+
+## Deutsch (German Guide & Tools)
+
+Die vollständige deutschsprachige Dokumentation findest du in **[README.de.md](./README.de.md)**.
+
+- **[3D-Lasergravur Tiefenkarte (16-Bit PNG)](https://aidepthmap.com/de/depth-map-for-laser-engraving?utm_source=github.com)** – LightBurn 3D Sliced & xTool F1 Ultra XCS 3D Emboss
+- **[Tiefenkarte aus Foto erstellen (KI)](https://aidepthmap.com/de?utm_source=github.com)** · **[3D-Relief Generator](https://aidepthmap.com/de/3d-relief-generator?utm_source=github.com)** · **[Bild in STL umwandeln (kostenlos & lokal)](https://aidepthmap.com/de/depth-map-to-stl?utm_source=github.com)**
+- **[3D Lithophan-Generator (DSGVO-lokal, 5 Formen)](https://aidepthmap.com/de/lithophane-maker?utm_source=github.com)** · **[16-Bit-PNG-Prüfer](https://aidepthmap.com/de/16-bit-depth-map-generator?utm_source=github.com)**
+- Deutsche Praxis-Anleitungen: **[xTool F1 Ultra](https://aidepthmap.com/de/blog/xtool-3d-engraving?utm_source=github.com)** · **[LightBurn 3D Sliced](https://aidepthmap.com/de/blog/lightburn-3d-engraving?utm_source=github.com)** · **[CNC Vectric & Estlcam](https://aidepthmap.com/de/blog/cnc-bas-relief-depth-map-guide?utm_source=github.com)** · **[Lithophan Slicer-Profile](https://aidepthmap.com/de/blog/lithophane-slicer-settings-bambu-cura-prusa?utm_source=github.com)**
