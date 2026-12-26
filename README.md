@@ -64,3 +64,14 @@ Die vollständige deutschsprachige Dokumentation findest du in **[README.de.md](
 - **[Tiefenkarte aus Foto erstellen (KI)](https://aidepthmap.com/de?utm_source=github.com)** · **[3D-Relief Generator](https://aidepthmap.com/de/3d-relief-generator?utm_source=github.com)** · **[Bild in STL umwandeln (kostenlos & lokal)](https://aidepthmap.com/de/depth-map-to-stl?utm_source=github.com)**
 - **[3D Lithophan-Generator (DSGVO-lokal, 5 Formen)](https://aidepthmap.com/de/lithophane-maker?utm_source=github.com)** · **[16-Bit-PNG-Prüfer](https://aidepthmap.com/de/16-bit-depth-map-generator?utm_source=github.com)**
 - Deutsche Praxis-Anleitungen: **[xTool F1 Ultra](https://aidepthmap.com/de/blog/xtool-3d-engraving?utm_source=github.com)** · **[LightBurn 3D Sliced](https://aidepthmap.com/de/blog/lightburn-3d-engraving?utm_source=github.com)** · **[CNC Vectric & Estlcam](https://aidepthmap.com/de/blog/cnc-bas-relief-depth-map-guide?utm_source=github.com)** · **[Lithophan Slicer-Profile](https://aidepthmap.com/de/blog/lithophane-slicer-settings-bambu-cura-prusa?utm_source=github.com)**
+
+## Português do Brasil (Guia Completo e Ferramentas 16-Bit)
+
+Este pacote gratuito (**CC0 1.0 — uso pessoal e comercial liberado**) inclui **4 mapas de profundidade PNG de 16 bits reais** (`Color Type = 0`, 65.536 níveis contínuos sem efeito escada/banding) e **4 malhas `.STL` binárias 2-Manifold estanques** (0 arestas abertas, base plana em `Z = 0`) prontas para **LightBurn 3D Sliced**, **xTool F1 Ultra (XCS 3D Emboss)**, lasers fibra MOPA (30W–60W), CNC (**Vectric Aspire / Carveco / Estlcam**) e impressão 3D.
+
+- **[Depth Map para Gravação a Laser 3D (16-Bit)](https://aidepthmap.com/pt-BR/depth-map-for-laser-engraving?utm_source=github.com)** — Amostras grátis + parâmetros LightBurn 3D Sliced, MOPA (limpeza a cada 5–15 camadas, ângulo 37°) e xTool F1 Ultra
+- **[Transformar Imagem em STL Grátis (PNG/JPG para STL 2-Manifold)](https://aidepthmap.com/pt-BR/depth-map-to-stl?utm_source=github.com)** — 100% local no navegador (0 upload, sem cadastro), escala exata em mm
+- **[Verificador PNG 16-Bit Real (IHDR + IDAT) e Conversor Anti-Banding](https://aidepthmap.com/pt-BR/16-bit-depth-map-generator?utm_source=github.com)** — Audite profundidade nominal vs efetiva (>256 níveis) para laser, CNC, Blender e Unreal Engine
+- **[Litofania 3D Online Grátis (Prévia LED 2700K–6500K + IA)](https://aidepthmap.com/pt-BR/lithophane-maker?utm_source=github.com)** — 6 formatos incluindo Arco autoportante (90°–180°)
+- **[Transformar Imagem em 3D e Baixo-Relevo IA até 4K](https://aidepthmap.com/pt-BR/3d-relief-generator?utm_source=github.com)** — Moedas de latão e placas CNC de madeira com fundo preto puro `#000000`
+- **[Depth Map Generator IA (Mapa de Profundidade)](https://aidepthmap.com/pt-BR?utm_source=github.com)** — Converta fotos comuns em mapas de altura 16-bit com prévia 3D PBR
